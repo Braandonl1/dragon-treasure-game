@@ -1,0 +1,12 @@
+# Compiled files
+bin/
+*.class
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
